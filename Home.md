@@ -1,1 +1,1 @@
-# Welcome to the WebhookFunctionExample wiki!
+# Welcome to the WebhookFunctionExample wiki
